@@ -1,0 +1,12 @@
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+matplotlib>=3.8
+openpyxl>=3.1
+# only for the notebooks (final evaluation used torch 2.14.1 and xgboost 3.4.1)
+torch>=2.4
+xgboost>=2.1
+arch>=7.0
+transformers
+sentence-transformers
+libarchive-c
